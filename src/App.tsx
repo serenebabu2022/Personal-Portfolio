@@ -64,15 +64,7 @@ const skillGroups = [
   },
   {
     title: "Backend",
-    skills: [
-      "Node.js",
-      "Express.js",
-      "C#",
-      ".NET",
-      "ASP.NET Core",
-      "Python",
-      "Flask",
-    ],
+    skills: ["Python", "Flask", "Node.js", "C#", ".NET", "ASP.NET Core"],
   },
   {
     title: "Databases",
@@ -102,15 +94,8 @@ const skillGroups = [
 
 const experience = [
   {
-    period: "Sept 2025 — Present",
+    period: "Dec 2024 — Present",
     role: "Full Stack Developer",
-    company: "Caddayn, Remote",
-    detail:
-      "Built ASP.NET Core (.NET 8) Web APIs using C#, Entity Framework Core, LINQ, SQL Server and containerized using Docker for ERP-based employee management system",
-  },
-  {
-    period: "Dec 2024 — Sept 2025",
-    role: "Full Stack Developer Volunteer",
     company: "Orcawise, Dublin, Ireland",
     detail:
       "Developed a GenAI-powered chatbot platform using React (TypeScript) and Python Flask APIs. Integrated OpenAI LLMs and worked with LangChain-based RAG pipelines using embeddings and FAISS vector storage.",
